@@ -18,13 +18,13 @@ Pet-project — REST API для управления проектами, зад�
 
 | Компонент | Технология |
 |-----------|------------|
-| Язык | Python 3.11+ |
+| Язык | Python 3.14 |
 | Фреймворк | FastAPI |
-| ORM | SQLAlchemy 2.x |
+| ORM | SQLAlchemy 2.0.13 |
 | Миграции | Alembic |
 | Аутентификация | AuthX (JWT в cookie) |
 | Пароли | bcrypt |
-| Валидация | Pydantic 2.x |
+| Валидация | Pydantic 2.13.0 |
 | БД | SQLite |
 | Сервер | Uvicorn |
 | Тесты | pytest, httpx |
